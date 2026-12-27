@@ -80,6 +80,7 @@ public sealed class AppSettings
     public string DialogView { get; set; } = "";              // details | icons in that window; empty: like the main window
     public bool StayReady { get; set; }                     // closing the window keeps Wander ready in the notification area (and it starts there with Windows)
     public bool SetupSeen { get; set; }                     // the "replace the Windows explorer" window was shown
+    public string InstalledAt { get; set; } = "";            // the Wander.exe that was installed, or that the user chose to keep where it is
     public bool VerifyCopies { get; set; }
     public List<Workspace> Workspaces { get; set; } = new();
     public int UiScale { get; set; } = 100;                 // interface size in percent

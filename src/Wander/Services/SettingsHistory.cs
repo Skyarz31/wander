@@ -26,7 +26,7 @@ internal static class SettingsHistory
     {
         nameof(AppSettings.Tabs), nameof(AppSettings.ActiveTab), nameof(AppSettings.RightPath), nameof(AppSettings.DualPane), nameof(AppSettings.Maximized),
         nameof(AppSettings.Left), nameof(AppSettings.Top), nameof(AppSettings.Width), nameof(AppSettings.Height), nameof(AppSettings.SavedLeft), nameof(AppSettings.SavedTop),
-        nameof(AppSettings.DefaultHandler), nameof(AppSettings.SetupSeen), nameof(AppSettings.LastUpdateCheck), nameof(AppSettings.KnownLatest),
+        nameof(AppSettings.DefaultHandler), nameof(AppSettings.SetupSeen), nameof(AppSettings.InstalledAt), nameof(AppSettings.LastUpdateCheck), nameof(AppSettings.KnownLatest),
         nameof(AppSettings.AnnouncedUpdate), nameof(AppSettings.HiddenUpdate), nameof(AppSettings.CompanionReminder), nameof(AppSettings.LastRunVersion),
     };
 

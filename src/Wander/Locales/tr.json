@@ -1041,5 +1041,7 @@
   "Always use this app for {0} files in Wander": "Wander'da {0} dosyaları için her zaman bu uygulamayı kullan",
   "Find an app on this PC…": "Bu bilgisayarda uygulama bul…",
   "Choose an app": "Uygulama seç",
-  "Programs": "Programlar"
+  "Programs": "Programlar",
+  "Install Wander": "Wander'ı yükle",
+  "Wander is copied to this folder and added to the Start menu. You can then delete the file you downloaded.": "Wander bu klasöre kopyalanır ve Başlat menüsüne eklenir. Ardından indirdiğiniz dosyayı silebilirsiniz."
 }

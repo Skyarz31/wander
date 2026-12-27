@@ -70,6 +70,7 @@ A disk needs time to write a big file: about 50 seconds for 10 GB on a hard disk
 
 | What | Where |
 |---|---|
+| Wander itself, and its shortcut in the Start menu | `%LOCALAPPDATA%\Programs\Wander`, or the folder you chose at the first start |
 | Settings, and their previous version in case the file is damaged | `%APPDATA%\Wander` |
 | Default for folders, Win+E, start with Windows | your account's registry (`HKCU`), previous values restored when turned off |
 | Moves that are not finished yet | `%APPDATA%\Wander\moving`, emptied when they are |

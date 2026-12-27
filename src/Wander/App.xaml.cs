@@ -111,7 +111,7 @@ public partial class App : Application
         };
         if (CompanionFor != null) { StartCompanion(); CrashGuard.Started(); return; }
         SessionEnding += (_, _) => Quitting = true;
-        if (!Secondary && Environment.ProcessPath is { } self) FormerName.TakeOverRegistry(self);
+        if (!Secondary && Environment.ProcessPath is { } self) { FormerName.TakeOverRegistry(self); Installer.TakeOverStartup(self); }
         Wander.Services.IconCache.WarmStartup();
         var w = new MainWindow(); Mark("ctor");
         MainWindow = w;

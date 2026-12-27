@@ -25,6 +25,7 @@ public static class Uninstaller
         bool ok = new DefaultHandler().Disable();
         ok &= StartupRegistration.Set(false);
         Views.TaskbarMenu.Remove();
+        Installer.RemoveShortcut();
         try
         {
             using (var k = Registry.CurrentUser.OpenSubKey(@"Software\Wander")) if (k == null || k.SubKeyCount > 0 || k.ValueCount > 0) return ok;

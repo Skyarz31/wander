@@ -52,23 +52,23 @@ Wander is open to everyone, and **pull requests are welcome**, even for one word
 
 ## Install
 
-Wander is a single `.exe` file: there is no installer and nothing to set up. Windows 10 (version 1809 or later) or Windows 11, 64-bit.
+Wander is a single `.exe` file that installs itself at its first start. Windows 10 (version 1809 or later) or Windows 11, 64-bit.
 
 ### Step by step
 
 1. **Download.** Open the [latest release](https://github.com/Skyarz31/wander/releases/latest) and, under **Assets**, download **`Wander.exe`**.
-2. **Put it somewhere permanent.** Move `Wander.exe` to a folder you own and can write to, for example `C:\Tools\Wander` or a folder in your user profile. Avoid `C:\Program Files`: Wander updates itself by replacing its own file and never asks for administrator rights to do so.
-3. **(Optional) Verify the download.** Download `SHA256SUMS.txt` from the same release, then in PowerShell:
+2. **(Optional) Verify the download.** Download `SHA256SUMS.txt` from the same release, then in PowerShell:
 
    ```powershell
    Get-FileHash .\Wander.exe -Algorithm SHA256
    ```
 
    The hash must match the line for `Wander.exe` in `SHA256SUMS.txt`.
-4. **Run it.** Double-click `Wander.exe`.
+3. **Run it.** Double-click `Wander.exe`.
    - If **Windows protected your PC** (SmartScreen) appears, click **More info**, then **Run anyway**. This is expected: the executable is not code-signed.
    - If your PC does not have the **.NET 10 Desktop Runtime** (a free Microsoft component), Wander says so, downloads it from Microsoft and installs it: choose **Yes** when Windows asks. Wander then opens by itself. It does the same later if .NET 10 disappears from the PC.
-5. **Pin it** (optional). While Wander is running, right-click its icon in the taskbar and choose **Pin to taskbar**. You can also create a shortcut on your desktop or in the Start menu.
+4. **Choose where it is installed.** Wander proposes `%LOCALAPPDATA%\Programs\Wander`, on your Windows drive, and you can change it. It copies itself there and adds a shortcut to the Start menu: you can then delete the file you downloaded. Avoid `C:\Program Files`: Wander updates itself by replacing its own file and never asks for administrator rights to do so.
+5. **Pin it** (optional). While Wander is running, right-click its icon in the taskbar and choose **Pin to taskbar**. You can also create a shortcut on your desktop.
 6. **Choose what Wander takes over.** At the first start, a window explains each part (staying ready, folders and Win+E, administrator rights) before anything changes. If you keep administrator rights on, Windows then shows its own prompt: choose **Yes**. **Not now** leaves everything as it was, and you can change each part later in **Settings** (bottom of the sidebar).
 
 Wander checks for new versions every 10 minutes and when you come back to its window (you can turn it off). When one is out, an **Update available** card stays at the bottom of the sidebar, with a button that does everything. Nothing is installed without your click, see [Updates](#updates).

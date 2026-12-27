@@ -1047,5 +1047,7 @@
   "Always use this app for {0} files in Wander": "Всегда использовать это приложение для файлов {0} в Wander",
   "Find an app on this PC…": "Найти приложение на этом компьютере…",
   "Choose an app": "Выберите приложение",
-  "Programs": "Программы"
+  "Programs": "Программы",
+  "Install Wander": "Установить Wander",
+  "Wander is copied to this folder and added to the Start menu. You can then delete the file you downloaded.": "Wander будет скопирован в эту папку и добавлен в меню «Пуск». После этого скачанный файл можно удалить."
 }

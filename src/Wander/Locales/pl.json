@@ -1041,5 +1041,7 @@
   "Always use this app for {0} files in Wander": "Zawsze używaj tej aplikacji do plików {0} w Wander",
   "Find an app on this PC…": "Znajdź aplikację na tym komputerze…",
   "Choose an app": "Wybierz aplikację",
-  "Programs": "Programy"
+  "Programs": "Programy",
+  "Install Wander": "Zainstaluj Wander",
+  "Wander is copied to this folder and added to the Start menu. You can then delete the file you downloaded.": "Wander zostanie skopiowany do tego folderu i dodany do menu Start. Potem możesz usunąć pobrany plik."
 }

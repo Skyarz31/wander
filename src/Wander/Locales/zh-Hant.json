@@ -1041,5 +1041,7 @@
   "Always use this app for {0} files in Wander": "在 Wander 中一律使用此應用程式開啟 {0} 檔案",
   "Find an app on this PC…": "在此電腦上尋找應用程式…",
   "Choose an app": "選擇應用程式",
-  "Programs": "程式"
+  "Programs": "程式",
+  "Install Wander": "安裝 Wander",
+  "Wander is copied to this folder and added to the Start menu. You can then delete the file you downloaded.": "Wander 會複製到此資料夾並新增至「開始」功能表。之後您可以刪除下載的檔案。"
 }

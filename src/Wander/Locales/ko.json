@@ -1041,5 +1041,7 @@
   "Always use this app for {0} files in Wander": "Wander에서 {0} 파일을 항상 이 앱으로 열기",
   "Find an app on this PC…": "이 PC에서 앱 찾기…",
   "Choose an app": "앱 선택",
-  "Programs": "프로그램"
+  "Programs": "프로그램",
+  "Install Wander": "Wander 설치",
+  "Wander is copied to this folder and added to the Start menu. You can then delete the file you downloaded.": "Wander가 이 폴더에 복사되고 시작 메뉴에 추가됩니다. 그런 다음 다운로드한 파일을 삭제해도 됩니다."
 }

@@ -1037,5 +1037,7 @@
   "Always use this app for {0} files in Wander": "Toujours utiliser cette application pour les fichiers {0} dans Wander",
   "Find an app on this PC…": "Chercher une application sur ce PC…",
   "Choose an app": "Choisir une application",
-  "Programs": "Programmes"
+  "Programs": "Programmes",
+  "Install Wander": "Installer Wander",
+  "Wander is copied to this folder and added to the Start menu. You can then delete the file you downloaded.": "Wander est copié dans ce dossier et ajouté au menu Démarrer. Vous pouvez ensuite supprimer le fichier téléchargé."
 }

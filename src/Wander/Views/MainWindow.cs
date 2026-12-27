@@ -431,6 +431,7 @@ public sealed partial class MainWindow : Window
         Dispatcher.BeginInvoke(new Action(() =>
         {
             CrashGuard.TellAfterRestart(this);
+            if (InstallWindow.ShowIfNeeded(this)) return;
             WhatsNew.ShowIfNeeded(this, ShowVersions);
             SetupWindow.ShowIfNeeded(this);
             VersionsWindow.CheckInBackground();
